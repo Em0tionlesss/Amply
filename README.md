@@ -1,4 +1,4 @@
-# AmpRig
+# Amply
 
 Потрібно: CMake 3.22+, Git, компілятор C++17
 (Windows: Visual Studio 2022 з "Desktop development with C++"; macOS: Xcode).
